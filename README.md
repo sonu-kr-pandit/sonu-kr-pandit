@@ -35,7 +35,7 @@ I'm a backend developer based in **New Delhi, India**, working on LLM-powered pr
 - 🔭 Currently working on **SAMA.ai**
 - 🤖 Building AI agents and retrieval-augmented systems with **LangGraph**
 - ⚙️ Designing APIs and services with **Node.js** and **TypeScript**, backed by **Redis** and **Docker**
-- 🧩 **450+** problems solved across leetcode , gfg etc.
+- 🧩 **300+** problems solved on LeetCode
 - 🔍 Open to **SDE / Backend / AI Agent internships** (on-site, hybrid or remote)
 
 ## 🧰 Tech Stack
@@ -116,13 +116,6 @@ I'm a backend developer based in **New Delhi, India**, working on LLM-powered pr
 
 <div align="center">
 
-<a href="https://codolio.com/profile/ht.sonu">
-  <img src="assets/codolio-card.png" alt="Codolio dashboard: coding stats and ratings" width="80%" />
-</a>
-
-<!--
-LeetCode card (kept as a backup). To show it again, remove the comment markers around it:
-
 <a href="https://leetcode.com/u/SonuKumarPandit/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/SonuKumarPandit?theme=dark&font=Karma&ext=heatmap" />
@@ -130,7 +123,6 @@ LeetCode card (kept as a backup). To show it again, remove the comment markers a
     <img src="https://leetcard.jacoblin.cool/SonuKumarPandit?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats and submission heatmap" width="95%" />
   </picture>
 </a>
--->
 
 <br/><br/>
 
@@ -165,4 +157,5 @@ I'm always happy to talk about backend engineering, AI agents and internship opp
 <sub>⭐ If you find any of my projects useful, a star goes a long way.</sub>
 
 </div>
+
 
