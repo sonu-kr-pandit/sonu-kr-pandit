@@ -16,7 +16,8 @@
 
 <a href="https://www.linkedin.com/in/sonu-kumar-pandit-wjwj45"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:sonukumarpandit111111@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<a href="https://www.leetcode.com/ht_sonu23"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://leetcode.com/u/SonuKumarPandit/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+<a href="https://codolio.com/profile/ht.sonu"><img src="https://img.shields.io/badge/Codolio-6C47FF?style=for-the-badge" alt="Codolio" /></a>
 
 <br/><br/>
 
@@ -34,7 +35,7 @@ I'm a backend developer based in **New Delhi, India**, working on LLM-powered pr
 - 🔭 Currently working on **SAMA.ai**
 - 🤖 Building AI agents and retrieval-augmented systems with **LangGraph**
 - ⚙️ Designing APIs and services with **Node.js** and **TypeScript**, backed by **Redis** and **Docker**
-- 🧩 **300+** problems solved on LeetCode
+- 🧩 **450+** problems solved across leetcode , gfg etc
 - 🔍 Open to **SDE / Backend / AI Agent internships** (on-site, hybrid or remote)
 
 ## 🧰 Tech Stack
@@ -101,15 +102,31 @@ I'm a backend developer based in **New Delhi, India**, working on LLM-powered pr
 
 </div>
 
-### 📈 Contribution & Commit Activity
+### 📈 Contribution Activity
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sonu-kr-pandit&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sonu-kr-pandit&theme=github-light&hide_border=true&area=true&custom_title=Contribution%20Activity" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sonu-kr-pandit&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="95%" />
-</picture>
+<a href="https://github.com/sonu-kr-pandit">
+  <img src="https://ghchart.rshah.org/2f81f7/sonu-kr-pandit" alt="Contribution calendar" width="95%" />
+</a>
+
+</div>
+
+## 🧩 Coding Profiles
+
+<div align="center">
+
+<a href="https://leetcode.com/u/SonuKumarPandit/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/SonuKumarPandit?theme=dark&font=Karma&ext=heatmap" />
+    <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/SonuKumarPandit?theme=light&font=Karma&ext=heatmap" />
+    <img src="https://leetcard.jacoblin.cool/SonuKumarPandit?theme=dark&font=Karma&ext=heatmap" alt="LeetCode stats and submission heatmap" width="95%" />
+  </picture>
+</a>
+
+<br/><br/>
+
+<a href="https://codolio.com/profile/ht.sonu"><img src="https://img.shields.io/badge/View%20my%20Codolio%20profile-6C47FF?style=for-the-badge" alt="Codolio profile" /></a>
 
 </div>
 
@@ -132,10 +149,12 @@ I'm always happy to talk about backend engineering, AI agents and internship opp
 
 - 💼 [LinkedIn](https://www.linkedin.com/in/sonu-kumar-pandit-wjwj45)
 - 📫 [sonukumarpandit111111@gmail.com](mailto:sonukumarpandit111111@gmail.com)
-- 🧠 [LeetCode](https://www.leetcode.com/ht_sonu23)
+- 🧠 [LeetCode](https://leetcode.com/u/SonuKumarPandit/)
+- 📊 [Codolio](https://codolio.com/profile/ht.sonu)
 
 <div align="center">
 
 <sub>⭐ If you find any of my projects useful, a star goes a long way.</sub>
 
 </div>
+
