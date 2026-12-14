@@ -1,27 +1,141 @@
-<h1 align="center">Hi 👋, I'm Sonu Kumar Pandit</h1>
-<h3 align="center">Backend & AI Agent Developer 🛠️ Node.js · TypeScript · RAG · LangGraph · Docker · Redis | Open to SDE / Backend internships</h3>
+<div align="center">
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=sonu-kr-pandit&label=Profile%20views&color=0e75b6&style=flat" alt="sonu-kr-pandit" /> </p>
+# Sonu Kumar Pandit
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=sonu-kr-pandit" alt="sonu-kr-pandit" /></a> </p>
+### Backend & AI Agent Developer
 
-- 🔭 I’m currently working on **SAMA.ai**
+*I build scalable backend systems and AI agents that actually ship.*
 
-- 📫 How to reach me **sonukumarpandit111111@gmail.com**
+<img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
+<img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+<img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangGraph" />
+<img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
 
-- ⚡ Fun fact **I'm an engineer**
+<br/>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/www.linkedin.com/in/sonu-kumar-pandit-wjwj45" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/sonu-kumar-pandit-wjwj45" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/ht_sonu23" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="ht_sonu23" height="30" width="40" /></a>
-</p>
+<a href="https://www.linkedin.com/in/sonu-kumar-pandit-wjwj45"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:sonukumarpandit111111@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.leetcode.com/ht_sonu23"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://kafka.apache.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/apache_kafka/apache_kafka-icon.svg" alt="kafka" width="40" height="40"/> </a> <a href="https://kubernetes.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="kubernetes" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://www.nginx.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nginx/nginx-original.svg" alt="nginx" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://www.postgresql.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original-wordmark.svg" alt="postgresql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redis.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original-wordmark.svg" alt="redis" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+<br/><br/>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=sonu-kr-pandit&show_icons=true&locale=en&layout=compact" alt="sonu-kr-pandit" /></p>
+<img src="https://komarev.com/ghpvc/?username=sonu-kr-pandit&label=Profile%20views&color=0e75b6&style=flat-square" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/sonu-kr-pandit?label=Followers&style=flat-square&logo=github" alt="GitHub followers" />
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=sonu-kr-pandit&show_icons=true&locale=en" alt="sonu-kr-pandit" /></p>
+</div>
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=sonu-kr-pandit&" alt="sonu-kr-pandit" /></p>
+---
+
+## 👨‍💻 About Me
+
+I'm a backend developer based in **New Delhi, India**, working on LLM-powered products, RAG pipelines and agent workflows.
+
+- 🔭 Currently working on **SAMA.ai**
+- 🤖 Building AI agents and retrieval-augmented systems with **LangGraph**
+- ⚙️ Designing APIs and services with **Node.js** and **TypeScript**, backed by **Redis** and **Docker**
+- 🧩 **300+** problems solved on LeetCode
+- 🔍 Open to **SDE / Backend / AI Agent internships** (on-site, hybrid or remote)
+
+## 🧰 Tech Stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=ts,js,nodejs,express,cpp,react,html,css,tailwind&perline=9" alt="Languages and frameworks" />
+<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,redis,kafka,mongodb,postgres,mysql,nginx,aws&perline=9" alt="Infrastructure and databases" />
+<br/>
+<img src="https://skillicons.dev/icons?i=linux,git,github,postman,figma&perline=9" alt="Tools" />
+
+</div>
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<a href="https://github.com/sonu-kr-pandit">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sonu-kr-pandit&theme=github_dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sonu-kr-pandit&theme=default" />
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=sonu-kr-pandit&theme=github_dark" alt="Profile details" width="95%" />
+  </picture>
+</a>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sonu-kr-pandit&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sonu-kr-pandit&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sonu-kr-pandit&theme=github_dark" alt="Total stars, commits, PRs and issues" width="48%" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sonu-kr-pandit&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sonu-kr-pandit&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=sonu-kr-pandit&theme=github_dark" alt="Most used languages" width="48%" />
+</picture>
+
+<br/>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sonu-kr-pandit&theme=github_dark" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sonu-kr-pandit&theme=default" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=sonu-kr-pandit&theme=github_dark" alt="Repositories per language" width="48%" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sonu-kr-pandit&theme=github_dark&utcOffset=5.5" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sonu-kr-pandit&theme=default&utcOffset=5.5" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=sonu-kr-pandit&theme=github_dark&utcOffset=5.5" alt="Productive time of day (IST)" width="48%" />
+</picture>
+
+</div>
+
+### 🔥 Contribution Streak
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sonu-kr-pandit&theme=github-dark-blue&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com/?user=sonu-kr-pandit&theme=default&hide_border=true" />
+  <img src="https://streak-stats.demolab.com/?user=sonu-kr-pandit&theme=github-dark-blue&hide_border=true" alt="Contribution streak" />
+</picture>
+
+</div>
+
+### 📈 Contribution & Commit Activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sonu-kr-pandit&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=sonu-kr-pandit&theme=github-light&hide_border=true&area=true&custom_title=Contribution%20Activity" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=sonu-kr-pandit&theme=tokyo-night&hide_border=true&area=true&custom_title=Contribution%20Activity" alt="Contribution activity graph" width="95%" />
+</picture>
+
+</div>
+
+## 📌 Featured Projects
+
+Check out my pinned repositories above, or browse everything on my [GitHub profile](https://github.com/sonu-kr-pandit?tab=repositories).
+
+<!--
+Once you have your best projects ready, replace the paragraph above with a table like this
+(update the repo names, descriptions and links before uncommenting):
+
+| Project | Description | Tech |
+|---|---|---|
+| [Project Name](https://github.com/sonu-kr-pandit/REPO-NAME) | One line on what it does | Node.js, TypeScript |
+-->
+
+## 🤝 Let's Connect
+
+I'm always happy to talk about backend engineering, AI agents and internship opportunities.
+
+- 💼 [LinkedIn](https://www.linkedin.com/in/sonu-kumar-pandit-wjwj45)
+- 📫 [sonukumarpandit111111@gmail.com](mailto:sonukumarpandit111111@gmail.com)
+- 🧠 [LeetCode](https://www.leetcode.com/ht_sonu23)
+
+<div align="center">
+
+<sub>⭐ If you find any of my projects useful, a star goes a long way.</sub>
+
+</div>
